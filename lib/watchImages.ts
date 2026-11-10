@@ -1,12 +1,16 @@
 // Local thumbnails keyed by model number (files live in /public/watches).
 const files: Record<string, string> = {
   "29407": "/watches/29407.webp",
+  "29411": "/watches/29411.webp",
   "44719": "/watches/44719.webp",
   "48843": "/watches/48843.webp",
   "49040": "/watches/49040.webp",
   "49125": "/watches/49125.webp",
   "49850": "/watches/49850.webp",
   "50948": "/watches/50948.webp",
+  "35681": "/watches/35681.webp",
+  "50642": "/watches/50642.webp",
+  "50962": "/watches/50962.webp",
   "51052": "/watches/51052.webp",
   "51057": "/watches/51057.webp",
   "51061": "/watches/51061.webp",
