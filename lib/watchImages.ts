@@ -30,6 +30,7 @@ const files: Record<string, string> = {
   "70072": "/watches/70072.webp",
   "70232": "/watches/70232.webp",
   "70246": "/watches/70246.webp",
+  "70266": "/watches/70266.webp",
   "70268": "/watches/70268.webp",
   "70270": "/watches/70270.webp",
   "70271": "/watches/70271.webp",
