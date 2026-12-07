@@ -56,6 +56,7 @@ const files: Record<string, string> = {
   "70412": "/watches/70412.webp",
   "70438": "/watches/70438.webp",
   "70439": "/watches/70439.webp",
+  "70775": "/watches/70775.webp",
   "79012": "/watches/79012.webp",
   "ACW-GA-L-500": "/watches/ACW-GA-L-500.webp",
   "ACW532-002": "/watches/ACW532-002.webp",
